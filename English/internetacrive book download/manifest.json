@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Archive.org Side Panel",
+  "version": "1.0",
+  "description": "Shows a side panel on archive.org pages",
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://archive.org/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://archive.org/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
